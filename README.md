@@ -44,6 +44,7 @@ These are present in the current source:
 - The arrays are indexed from 1 but sized for indices `0` to `days - 1`, so reading the last price writes past the end
   of the array. AddressSanitizer reports this when the file has a value for every day. Other loops can also read outside the arrays.
 - A missing price file crashes the program, and no input is validated (month, day numbers, quantities, file length).
+- Non-numeric input or end of input at the menu makes it loop forever, printing "invalid choice".
 - After a purchase or sale in the menu, the budget is adjusted using the initial purchase's price and quantity instead
   of the current transaction's.
 - If the initial purchase exceeds the budget, a loop counter is used without being initialised.
