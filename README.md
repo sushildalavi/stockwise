@@ -1,4 +1,4 @@
-# StockWise
+# stockwise
 
 A console program that reads one month of daily stock prices, lets you record buy and sell transactions against a
 budget, reports what those transactions were worth, and draws the price series with BGI graphics. It is a single
